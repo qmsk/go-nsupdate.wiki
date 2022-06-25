@@ -1,4 +1,4 @@
-You may want to run go-nsupdate as a systemd service.
+You may want to run go-nsupdate as a systemd service. This example secures the service by running it as a dynamic user and write-protects the file system.
 
 `/etc/systemd/systemd/go-nsupdate.service`:
 ~~~
