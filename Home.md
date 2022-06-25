@@ -1,3 +1,3 @@
 Welcome to the go-nsupdate wiki!
 
-* [How to use go-nsupdate as a systemd service](systemd.md)
+* [How to run go-nsupdate using systemd](How-to-run-go-nsupdate-using-systemd)
