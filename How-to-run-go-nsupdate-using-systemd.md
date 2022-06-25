@@ -37,6 +37,7 @@ GO_NSUPDATE_NAME="someexample.dyn.example"
 To secure the configuration and run the service:
 ~~~
 chmod 0600 /etc/go-nsupdate.conf
+systemctl daemon-reload
 systemctl enable go-nsupdate.service
 systemctl start go-nsupdate.service
 ~~~
